@@ -1,0 +1,66 @@
+[2026-12-14 19:45:39] === Starting Full 63-Task Terminal-Bench 4 Run (9 batches x 7 tasks) | free=80.7 GiB ===
+[2026-12-14 19:45:41] Pruned 12 terminal-bench image ID(s); free disk now 84.3 GiB
+[2026-12-14 19:45:41] --- batch_01 (7 tasks) ---
+[2026-12-14 19:45:41] [iter/batch_01] Starting 7 task(s) (conc=4, free=84.3 GiB): distributed-dedup, foodstuff-beta-activity, formal-crypto, layout-config-recreation, layout-config-recreation2, react-lead-form, retro-console-soc
+[2026-12-14 20:26:31] [iter/batch_01] Finished rc=0 in 2450.3s: done=7/7 pass=2 exc=1 cost=$0.7322
+[2026-12-14 20:26:31] [omega/batch_01] Starting 7 task(s) (conc=5, free=58.9 GiB): distributed-dedup, foodstuff-beta-activity, formal-crypto, layout-config-recreation, layout-config-recreation2, react-lead-form, retro-console-soc
+[2026-12-14 20:38:49] [omega/batch_01] Finished rc=0 in 737.5s: done=7/7 pass=0 exc=1 cost=$0.2161
+[2026-12-14 20:38:53] Pruned 13 terminal-bench image ID(s); free disk now 78.2 GiB
+[2026-12-14 20:38:53] === Cumulative after batch_01: Iter 2/7 (28.6%, $0.73, exc=1) | Omega 0/7 (0.0%, $0.22, exc=1) | free=78.2 GiB ===
+[2026-12-14 20:38:53] --- batch_02 (7 tasks) ---
+[2026-12-14 20:38:53] [iter/batch_02] Starting 7 task(s) (conc=4, free=78.2 GiB): fin-saccr-rwa, freecad-impeller, lake-temp-glm, legacy-utility-triage, live-database-cutover, production-planning, risk-scorer-replay
+[2026-12-14 21:02:02] [iter/batch_02] Finished rc=0 in 1389.3s: done=7/7 pass=0 exc=3 cost=$0.4600
+[2026-12-14 21:02:02] [omega/batch_02] Starting 7 task(s) (conc=5, free=63.4 GiB): fin-saccr-rwa, freecad-impeller, lake-temp-glm, legacy-utility-triage, live-database-cutover, production-planning, risk-scorer-replay
+[2026-12-14 21:18:35] [omega/batch_02] Finished rc=0 in 992.4s: done=7/7 pass=0 exc=2 cost=$0.2115
+[2026-12-14 21:18:41] Pruned 17 terminal-bench image ID(s); free disk now 78.1 GiB
+[2026-12-14 21:18:41] === Cumulative after batch_02: Iter 2/14 (14.3%, $1.19, exc=4) | Omega 0/14 (0.0%, $0.43, exc=3) | free=78.1 GiB ===
+[2026-12-14 21:18:41] --- batch_03 (7 tasks) ---
+[2026-12-14 21:18:41] [iter/batch_03] Starting 7 task(s) (conc=4, free=78.1 GiB): embedding-drift-monitor, freecad-platform-drawing, ks-solver-cpp, medical-claims-processing, photonic-waveguide-routing, pretrain-shard-corruption, roy-polymorph-cn
+[2026-12-14 21:48:37] [iter/batch_03] Finished rc=0 in 1796.3s: done=7/7 pass=1 exc=1 cost=$0.7360
+[2026-12-14 21:48:37] [omega/batch_03] Starting 7 task(s) (conc=5, free=66.9 GiB): embedding-drift-monitor, freecad-platform-drawing, ks-solver-cpp, medical-claims-processing, photonic-waveguide-routing, pretrain-shard-corruption, roy-polymorph-cn
+[2026-12-14 22:09:23] [omega/batch_03] Finished rc=0 in 1246.1s: done=7/7 pass=0 exc=1 cost=$0.2840
+[2026-12-14 22:09:29] Pruned 12 terminal-bench image ID(s); free disk now 77.9 GiB
+[2026-12-14 22:09:29] === Cumulative after batch_03: Iter 3/21 (14.3%, $1.93, exc=5) | Omega 0/21 (0.0%, $0.71, exc=4) | free=77.9 GiB ===
+[2026-12-14 22:09:29] --- batch_04 (7 tasks) ---
+[2026-12-14 22:09:29] [iter/batch_04] Starting 7 task(s) (conc=4, free=77.9 GiB): coq-block-bound, freecad-spring-clip, intrastat-meldung, ontology-kg-querying, protein-autointerp-disulfide, rs-archive-clone, takens-embedding-lean
+[2026-12-14 22:56:41] [iter/batch_04] Finished rc=0 in 2832.4s: done=7/7 pass=0 exc=1 cost=$0.9152
+[2026-12-14 22:56:41] [omega/batch_04] Starting 7 task(s) (conc=5, free=47.0 GiB): coq-block-bound, freecad-spring-clip, intrastat-meldung, ontology-kg-querying, protein-autointerp-disulfide, rs-archive-clone, takens-embedding-lean
+[2026-12-14 23:24:19] [omega/batch_04] Finished rc=0 in 1658.0s: done=7/7 pass=0 exc=0 cost=$0.3115
+[2026-12-14 23:24:51] Pruned 19 terminal-bench image ID(s); free disk now 77.5 GiB
+[2026-12-14 23:24:51] === Cumulative after batch_04: Iter 3/28 (10.7%, $2.84, exc=6) | Omega 0/28 (0.0%, $1.02, exc=4) | free=77.5 GiB ===
+[2026-12-14 23:24:51] --- batch_05 (7 tasks) ---
+[2026-12-14 23:24:51] [iter/batch_05] Starting 7 task(s) (conc=4, free=77.5 GiB): cargo-flight-dispatch, freight-dispatch-shift, html-js-filter, nextjs-performance, satb-audio-transcription, session-window-debug, uefi-bootkit
+[2026-12-15 00:03:03] [iter/batch_05] Finished rc=0 in 2292.6s: done=7/7 pass=0 exc=0 cost=$0.7127
+[2026-12-15 00:03:03] [omega/batch_05] Starting 7 task(s) (conc=5, free=68.7 GiB): cargo-flight-dispatch, freight-dispatch-shift, html-js-filter, nextjs-performance, satb-audio-transcription, session-window-debug, uefi-bootkit
+[2026-12-15 00:27:40] [omega/batch_05] Finished rc=0 in 1476.1s: done=7/7 pass=0 exc=0 cost=$0.2523
+[2026-12-15 00:27:47] Pruned 16 terminal-bench image ID(s); free disk now 76.7 GiB
+[2026-12-15 00:27:47] === Cumulative after batch_05: Iter 3/35 (8.6%, $3.56, exc=6) | Omega 0/35 (0.0%, $1.28, exc=4) | free=76.7 GiB ===
+[2026-12-15 00:27:47] --- batch_06 (7 tasks) ---
+[2026-12-15 00:27:47] [iter/batch_06] Starting 7 task(s) (conc=4, free=76.7 GiB): bun-sourcemap-leak, glycan-ms2-elucidation, hof-topology-interpenetration, mvcc-lsm-compaction, sglang-qwen-burst, shadow-relay, wdm-design
+[2026-12-15 01:07:46] [iter/batch_06] Finished rc=0 in 2399.2s: done=7/7 pass=0 exc=0 cost=$0.7638
+[2026-12-15 01:07:46] [omega/batch_06] Starting 7 task(s) (conc=5, free=72.1 GiB): bun-sourcemap-leak, glycan-ms2-elucidation, hof-topology-interpenetration, mvcc-lsm-compaction, sglang-qwen-burst, shadow-relay, wdm-design
+[2026-12-15 01:25:25] [omega/batch_06] Finished rc=0 in 1058.7s: done=7/7 pass=0 exc=0 cost=$0.3220
+[2026-12-15 01:25:27] Pruned 14 terminal-bench image ID(s); free disk now 76.7 GiB
+[2026-12-15 01:25:27] === Cumulative after batch_06: Iter 3/42 (7.1%, $4.32, exc=6) | Omega 0/42 (0.0%, $1.60, exc=4) | free=76.7 GiB ===
+[2026-12-15 01:25:27] --- batch_07 (7 tasks) ---
+[2026-12-15 01:25:27] [iter/batch_07] Starting 7 task(s) (conc=4, free=76.7 GiB): batched-eval-parity, data-anonymization, gsea-proteomics, music-harmony, payments-pipeline-fix, sound-change-cascade, telecom-entity-resolution
+[2026-12-15 02:04:20] [iter/batch_07] Finished rc=0 in 2332.2s: done=7/7 pass=0 exc=1 cost=$0.9335
+[2026-12-15 02:04:20] [omega/batch_07] Starting 7 task(s) (conc=5, free=72.4 GiB): batched-eval-parity, data-anonymization, gsea-proteomics, music-harmony, payments-pipeline-fix, sound-change-cascade, telecom-entity-resolution
+[2026-12-15 02:11:54] [omega/batch_07] Finished rc=0 in 454.8s: done=7/7 pass=0 exc=1 cost=$0.1694
+[2026-12-15 02:11:56] Pruned 15 terminal-bench image ID(s); free disk now 76.4 GiB
+[2026-12-15 02:11:56] === Cumulative after batch_07: Iter 3/49 (6.1%, $5.25, exc=7) | Omega 0/49 (0.0%, $1.77, exc=5) | free=76.4 GiB ===
+[2026-12-15 02:11:56] --- batch_08 (7 tasks) ---
+[2026-12-15 02:11:56] [iter/batch_08] Starting 7 task(s) (conc=4, free=76.4 GiB): atrx-vep-crispr, biped-contact-dynamics, cumulative-layout-shift, heat-pump-warranty, mp-checkpoint-consolidation, vba-userform-port, vllm-deepseek-streaming
+[2026-12-15 02:42:19] [iter/batch_08] Finished rc=0 in 1822.5s: done=7/7 pass=0 exc=2 cost=$0.7088
+[2026-12-15 02:42:19] [omega/batch_08] Starting 7 task(s) (conc=5, free=65.7 GiB): atrx-vep-crispr, biped-contact-dynamics, cumulative-layout-shift, heat-pump-warranty, mp-checkpoint-consolidation, vba-userform-port, vllm-deepseek-streaming
+[2026-12-15 02:46:35] [omega/batch_08] Finished rc=0 in 255.7s: done=7/7 pass=0 exc=2 cost=$0.1321
+[2026-12-15 02:46:39] Pruned 16 terminal-bench image ID(s); free disk now 74.9 GiB
+[2026-12-15 02:46:39] === Cumulative after batch_08: Iter 3/56 (5.4%, $5.96, exc=9) | Omega 0/56 (0.0%, $1.90, exc=7) | free=74.9 GiB ===
+[2026-12-15 02:46:39] --- batch_09 (7 tasks) ---
+[2026-12-15 02:46:39] [iter/batch_09] Starting 7 task(s) (conc=4, free=74.9 GiB): cad-model, ctr-optimization, interleaved-vigenere, kv-live-surgery, vf2-speedup-networkx, vpp-loss-divergence, wal-recovery-ordering
+[2026-12-15 03:29:32] [iter/batch_09] Finished rc=0 in 2573.2s: done=7/7 pass=1 exc=1 cost=$0.5977
+[2026-12-15 03:29:32] [omega/batch_09] Starting 7 task(s) (conc=5, free=57.8 GiB): cad-model, ctr-optimization, interleaved-vigenere, kv-live-surgery, vf2-speedup-networkx, vpp-loss-divergence, wal-recovery-ordering
+[2026-12-15 03:42:24] [omega/batch_09] Finished rc=0 in 771.9s: done=7/7 pass=0 exc=1 cost=$0.2874
+[2026-12-15 03:42:32] Pruned 15 terminal-bench image ID(s); free disk now 74.7 GiB
+[2026-12-15 03:42:32] === Cumulative after batch_09: Iter 4/63 (6.3%, $6.56, exc=10) | Omega 0/63 (0.0%, $2.19, exc=8) | free=74.7 GiB ===
+[2026-12-15 03:42:32] === ALL 9 BATCHES (63 TASKS x 2 HARNESSES) FINISHED ===

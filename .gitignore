@@ -1,0 +1,16 @@
+# Unpacked local trace directories (archives are tracked as traces.tar.gz)
+data/traces/**/traces/
+
+# Secrets & credentials
+.env
+.env.*
+*.key
+*.token
+*.pem
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+*.tmp
