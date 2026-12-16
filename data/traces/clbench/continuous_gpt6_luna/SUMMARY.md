@@ -18,8 +18,8 @@
 | **`omega_harness`** (`BGI-Foundry/Omega` @ `33eac21f`) | **`0.3850`** (`15.40/40`) | `0.1783` (`27.5%` acc) | **`+0.2067`** (`+8.27`) | **`50.0%`** (`55.0% → 45.0%`) | `3.15` (`3.10 → 3.20`) | `1` *(10 base)* | `347` | **`0.0%`** (`0 / 3.30M`) | `$0.3527` |
 
 - **Exact OpenRouter dashboard spend (including 40-instance stateless baselines + aborted pre-throttle attempt):**
-  - `<redacted_api_key_file>`: **`$0.1815`** (`$0.0664` continual + `$0.0798` baseline + `$0.0353` aborted/smoke)
-  - `<redacted_api_key_file>`: **`$0.9300`** (`$0.3527` continual + `$0.3456` baseline + `$0.2317` aborted/smoke)
+  - `Iter` (OpenRouter): **`$0.1815`** (`$0.0664` continual + `$0.0798` baseline + `$0.0353` aborted/smoke)
+  - `Omega` (OpenRouter): **`$0.9300`** (`$0.3527` continual + `$0.3456` baseline + `$0.2317` aborted/smoke)
 - **Secret scan:** Verified **0** occurrences of any API key (`DEEPSEEK_API_KEY`, `<redacted_api_key_file>`, `<redacted_api_key_file>`) across all uncompressed and `.json.gz` files in this directory.
 
 ---
